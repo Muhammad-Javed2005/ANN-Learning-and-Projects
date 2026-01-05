@@ -36,12 +36,12 @@ implementations, and experiments**, instead of just theoretical study.
 
 ## Tech Stack
 
--   **Language:** Python 3.11\
+-   **Language:** Python 3.11
 -   **Libraries Used:**
-    -   NumPy\
-    -   Pandas\
-    -   Scikit-learn\
-    -   Matplotlib\
+    -   NumPy
+    -   Pandas
+    -   Scikit-learn
+    -   Matplotlib
 -   **Environment:** Jupyter Notebook
 
 ------------------------------------------------------------------------
@@ -134,15 +134,15 @@ jupyter notebook
 
 ## Author
 
-**Muhammad Javed**\
-Computer Engineering Student \| Machine Learning Enthusiast
+**Muhammad Javed**
+Computer Engineering Student | Machine Learning Enthusiast
 
 ------------------------------------------------------------------------
 
 ## Contact
 
--   **GitHub:** https://github.com/Muhammad-Javed2005\
--   **LinkedIn:** https://www.linkedin.com/in/muhammad-javed-24b262369/\
+-   **GitHub:** https://github.com/Muhammad-Javed2005
+-   **LinkedIn:** https://www.linkedin.com/in/muhammad-javed-24b262369/
 -   **Email:** muhammadjaved.tech5@gmail.com
 
 ------------------------------------------------------------------------
